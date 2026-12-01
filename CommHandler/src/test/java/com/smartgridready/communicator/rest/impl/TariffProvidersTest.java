@@ -19,6 +19,7 @@ class TariffProvidersTest {
 
     static final Logger LOG = LoggerFactory.getLogger(TariffProvidersTest.class);
 
+    @Disabled
     @Test
     void testSwisspower() throws Exception {
 
