@@ -8,7 +8,7 @@
 plugins {
     id 'java-library'
     id 'maven-publish'
-    id 'com.github.bjornvester.xjc' version '1.8.2'
+    id 'com.github.bjornvester.xjc' version '1.9.1'
 }
 
 repositories {
@@ -43,8 +43,8 @@ processResources {
 }
 
 dependencies {
-    api group: 'jakarta.xml.bind', name: 'jakarta.xml.bind-api', version: '4.0.2'
-    compileOnly group: 'com.sun.xml.bind', name: 'jaxb-impl', version: '4.0.5'
+    api group: 'jakarta.xml.bind', name: 'jakarta.xml.bind-api', version: '4.0.5'
+    compileOnly group: 'com.sun.xml.bind', name: 'jaxb-impl', version: '4.0.9'
 }
 
 publishing {

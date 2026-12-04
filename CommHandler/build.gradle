@@ -87,25 +87,25 @@ if (project.hasProperty("snapshots")) {
 
 dependencies {
     api group: 'com.smartgridready', name: 'sgr-specification', version: "2.3${sgr_spec_suffix}"
-    implementation group: 'com.sun.xml.bind', name: 'jaxb-impl', version: '4.0.6'
+    implementation group: 'com.sun.xml.bind', name: 'jaxb-impl', version: '4.0.9'
 
     api group: 'com.smartgridready', name: 'sgr-driver-api', version: "2.4.0${sgr_driver_suffix}"
     testRuntimeOnly group: 'com.smartgridready', name: 'sgr-driver-j2mod', version: "1.1.0${modbus_suffix}"
     testRuntimeOnly group: 'com.smartgridready', name: 'sgr-driver-apachehttp', version: "2.2.0${apachehttp_suffix}"
     testRuntimeOnly group: 'com.smartgridready', name: 'sgr-driver-hivemq', version: "2.1.0${hivemq_suffix}"
 
-    api group: 'com.fasterxml.jackson.core', name: 'jackson-databind', version: '2.18.4'
+    api group: 'com.fasterxml.jackson.core', name: 'jackson-databind', version: '2.23.0'
     implementation group: 'io.burt', name: 'jmespath-core', version: '0.6.0'
     implementation group: 'io.burt', name: 'jmespath-jackson', version: '0.6.0'
-    implementation group: 'com.dashjoin', name: 'jsonata', version: '0.9.8'
-    implementation group: 'commons-io', name: 'commons-io', version: '2.15.1'
-    implementation group: 'org.apache.commons', name: 'commons-lang3', version: '3.19.0'
+    implementation group: 'com.dashjoin', name: 'jsonata', version: '0.9.11'
+    implementation group: 'commons-io', name: 'commons-io', version: '2.22.0'
+    implementation group: 'org.apache.commons', name: 'commons-lang3', version: '3.22.0'
     implementation group: 'jakarta.annotation', name: 'jakarta.annotation-api', version: '2.1.1'
     api group: 'io.vavr', name: 'vavr', version: '0.10.7'
 
     api group: 'io.reactivex.rxjava3', name: 'rxjava', version: '3.1.12'
 
-    implementation group: 'org.slf4j', name: 'slf4j-api', version: '2.0.17'
+    implementation group: 'org.slf4j', name: 'slf4j-api', version: '2.0.20'
 
     implementation "org.mapstruct:mapstruct:1.6.3"
     annotationProcessor "org.mapstruct:mapstruct-processor:1.6.3"
